@@ -6,7 +6,7 @@ A small web app where customers can see truck services and book one. Built as a 
 
 | Phase | Goal | Folder |
 |-------|------|--------|
-| 1. Frontend | React app (Vite). Services come from a JSON file, bookings are saved in `localStorage`. | `web/` |
+| 1. Frontend | React app (Vite) with two pages: the Bookings list and the Book a service form. Bookings are kept in state and saved in `localStorage`. | `web/` |
 | 2. Backend | Express REST API and a database. The React app talks to the API instead of `localStorage`. | `server/` (added in phase 2) |
 
 Do not start phase 2 until phase 1 is merged.
