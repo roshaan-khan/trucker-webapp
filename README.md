@@ -11,6 +11,10 @@ A small web app where customers can see truck services and book one. Built as a 
 
 Do not start phase 2 until phase 1 is merged.
 
+## Design
+
+UI design in Figma: https://www.figma.com/design/hW3ptX5gCpWLGQonQdhyI0 (private: ask Roshaan for access). Start with the frame `Design notes (read first)`. Each ticket names the frames to use.
+
 ## Run the frontend
 
 ```bash
