@@ -29,5 +29,5 @@ body:
     id: estimate
     attributes:
       label: Estimate (points)
-      description: "1 = a few hours, 2 = about a day, 3 = 2–3 days, 5 = too big, split it"
+      description: "1 = a few hours, 2 = about a day, 3 = a whole 3-day sprint, 5 = too big, split it"
       options: ["1", "2", "3", "5"]

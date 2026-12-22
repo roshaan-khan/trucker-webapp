@@ -1,6 +1,6 @@
 # How we work
 
-This project follows a small version of **Scrum**. You build the app in short **sprints** (one week each). Each sprint has a few **tickets** (GitHub issues) on the project board.
+This project follows a small version of **Scrum**. You build the app in short **sprints** (3 days each). Each sprint has a few **tickets** (GitHub issues) on the project board.
 
 ## The board
 
@@ -24,7 +24,7 @@ If a ticket is not clear, **ask before you start**. Writing a question in the ti
 
 ## Estimates
 
-Each ticket has an **Estimate** in points: 1 (small, a few hours), 2 (about a day), 3 (2–3 days), 5 (too big, split it). If a ticket takes much longer than the estimate, tell us early. It helps us plan better next time. It is not a problem.
+Each ticket has an **Estimate** in points: 1 (small, a few hours), 2 (about a day), 3 (the whole sprint, 3 days), 5 (too big, split it). If a ticket takes much longer than the estimate, tell us early. It helps us plan better next time. It is not a problem.
 
 ## Branches and commits
 
