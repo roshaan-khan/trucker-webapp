@@ -1,8 +1,13 @@
+import Navbar from './components/Navbar'
 import BookingsPage from './pages/BookingsPage'
-import './App.css'
 
 function App() {
-  return <BookingsPage />
+  return (
+    <>
+      <Navbar />
+      <BookingsPage />
+    </>
+  )
 }
 
 export default App
