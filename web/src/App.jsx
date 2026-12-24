@@ -1,12 +1,8 @@
-
+import BookingsPage from './pages/BookingsPage'
 import './App.css'
 
 function App() {
-  return (
-    <main>
-      <h1>Truck Service</h1>
-    </main>
-  )
+  return <BookingsPage />
 }
 
 export default App
