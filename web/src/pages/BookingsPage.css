@@ -1,8 +1,9 @@
+
 .bookings-page {
   width: 100%;
-  max-width: 1110px;
+  max-width: 1150px;
   margin: 0 auto;
-  padding: 40px 20px;
+  padding: 64px 20px 40px;
 }
 
 .bookings-header {
@@ -19,7 +20,7 @@
 }
 
 .book-service-button {
-  min-height: 52px;
+  min-height: 40px;
   padding: 0 24px;
   border: none;
   border-radius: 8px;
@@ -68,7 +69,7 @@
 .bookings-list {
   display: flex;
   flex-direction: column;
-  gap: 12px;
+  gap: 16px;
 }
 
 .booking-row {
@@ -76,7 +77,7 @@
   grid-template-columns: 1.2fr 1.5fr 1.2fr auto;
   align-items: center;
   gap: 20px;
-  min-height: 88px;
+  min-height: 100px;
   padding: 16px 20px;
   border: 1px solid #e5e7eb;
   border-radius: 8px;
@@ -94,15 +95,20 @@
   font-size: 14px;
 }
 
-.booking-service,
-.booking-phone {
+.booking-service {
+  margin: 0;
+  color: #333333;
+  font-size: 14px;
+}
+
+.booking-date {
   margin: 0;
   color: #666666;
   font-size: 14px;
 }
 
 .delete-button {
-  padding: 9px 16px;
+  padding: 7px 12px;
   border: 1px solid #d92d20;
   border-radius: 8px;
   background: #ffffff;
@@ -120,7 +126,12 @@
   }
 
   .booking-row {
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: 1fr;
     gap: 14px;
+  }
+
+  .delete-button {
+    justify-self: start;
+    padding: 6px 12px;
   }
 }
