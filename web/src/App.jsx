@@ -1,13 +1,11 @@
 import Navbar from './components/Navbar'
-import './App.css'
+import BookingsPage from './pages/BookingsPage'
 
 function App() {
   return (
     <>
       <Navbar />
-      <main>
-        <h1>Truck Service</h1>
-      </main>
+      <BookingsPage />
     </>
   )
 }
