@@ -1,11 +1,14 @@
-
+import Navbar from './components/Navbar'
 import './App.css'
 
 function App() {
   return (
-    <main>
-      <h1>Truck Service</h1>
-    </main>
+    <>
+      <Navbar />
+      <main>
+        <h1>Truck Service</h1>
+      </main>
+    </>
   )
 }
 
