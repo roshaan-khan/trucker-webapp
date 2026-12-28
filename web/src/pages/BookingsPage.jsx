@@ -2,7 +2,7 @@ import { useState } from 'react'
 import bookingsData from '../data/bookings'
 import './BookingsPage.css'
 
-function BookingRow({ name, phone, service, date }) {
+function BookingRow({ name, phone, service, date, onDelete }) {
   return (
     <div className="booking-row">
       <div className="booking-name">
@@ -13,7 +13,12 @@ function BookingRow({ name, phone, service, date }) {
       <p className="booking-service">{service}</p>
       <p className="booking-date">{date}</p>
 
-      <button type="button" className="delete-button">
+      <button
+        type="button"
+        className="delete-button"
+        aria-label={`Delete booking of ${name}`}
+        onClick={onDelete}
+      >
         Delete
       </button>
     </div>
@@ -21,7 +26,13 @@ function BookingRow({ name, phone, service, date }) {
 }
 
 function BookingsPage() {
-  const [bookings] = useState(bookingsData)
+  const [bookings, setBookings] = useState(bookingsData)
+
+  function handleDelete(id) {
+    setBookings((currentBookings) =>
+      currentBookings.filter((booking) => booking.id !== id)
+    )
+  }
 
   return (
     <main className="bookings-page">
@@ -50,6 +61,7 @@ function BookingsPage() {
             phone={booking.phone}
             service={booking.service}
             date={booking.date}
+            onDelete={() => handleDelete(booking.id)}
           />
         ))}
       </section>
