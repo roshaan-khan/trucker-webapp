@@ -28,6 +28,7 @@
   color: #ffffff;
   font-size: 16px;
   font-weight: 600;
+  cursor: pointer;
 }
 
 .book-service-button:hover {
@@ -51,19 +52,29 @@
   width: 180px;
   height: 42px;
   padding: 0 12px;
+  border: none;
   border-radius: 8px;
   background: #f0f2ff;
   color: #333333;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
   font-size: 14px;
-  cursor: default;
+  cursor: pointer;
 }
 
-.select-arrow {
-  font-size: 17px;
-  color: #666666;
+.empty-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  min-height: 250px;
+  text-align: center;
+}
+
+.empty-state p {
+  margin: 0;
+  color: #333333;
+  font-size: 18px;
+  font-weight: 600;
 }
 
 .bookings-list {
@@ -114,6 +125,7 @@
   background: #ffffff;
   color: #d92d20;
   font-size: 14px;
+  cursor: pointer;
 }
 
 @media (max-width: 600px) {

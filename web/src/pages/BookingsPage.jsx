@@ -1,5 +1,7 @@
+
 import { useState } from 'react'
 import bookingsData from '../data/bookings'
+import services from '../data/services'
 import './BookingsPage.css'
 
 function BookingRow({ name, phone, service, date, onDelete }) {
@@ -27,6 +29,7 @@ function BookingRow({ name, phone, service, date, onDelete }) {
 
 function BookingsPage() {
   const [bookings, setBookings] = useState(bookingsData)
+  const [selectedService, setSelectedService] = useState('All services')
 
   function handleDelete(id) {
     setBookings((currentBookings) =>
@@ -34,36 +37,62 @@ function BookingsPage() {
     )
   }
 
+  const filteredBookings =
+    selectedService === 'All services'
+      ? bookings
+      : bookings.filter((booking) => booking.service === selectedService)
+
   return (
     <main className="bookings-page">
       <div className="bookings-header">
         <h1>Bookings</h1>
 
-        <button type="button" className="book-service-button">
-          Book a service
-        </button>
+        {filteredBookings.length > 0 && (
+          <button type="button" className="book-service-button">
+            Book a service
+          </button>
+        )}
       </div>
 
       <div className="bookings-filter">
-        <label>Filter by service</label>
+        <label htmlFor="service-filter">Filter by service</label>
 
-        <div className="service-select">
-          <span>All services</span>
-          <span className="select-arrow">⌄</span>
-        </div>
+        <select
+          id="service-filter"
+          className="service-select"
+          value={selectedService}
+          onChange={(event) => setSelectedService(event.target.value)}
+        >
+          <option value="All services">All services</option>
+
+          {services.map((service) => (
+            <option key={service.id} value={service.title}>
+              {service.title}
+            </option>
+          ))}
+        </select>
       </div>
 
       <section className="bookings-list">
-        {bookings.map((booking) => (
-          <BookingRow
-            key={booking.id}
-            name={booking.name}
-            phone={booking.phone}
-            service={booking.service}
-            date={booking.date}
-            onDelete={() => handleDelete(booking.id)}
-          />
-        ))}
+        {filteredBookings.length > 0 ? (
+          filteredBookings.map((booking) => (
+            <BookingRow
+              key={booking.id}
+              name={booking.name}
+              phone={booking.phone}
+              service={booking.service}
+              date={booking.date}
+              onDelete={() => handleDelete(booking.id)}
+            />
+          ))
+        ) : (
+          <div className="empty-state">
+            <p>No bookings yet</p>
+            <button type="button" className="book-service-button">
+              Book a service
+            </button>
+          </div>
+        )}
       </section>
     </main>
   )
