@@ -47,11 +47,9 @@ function BookingsPage() {
       <div className="bookings-header">
         <h1>Bookings</h1>
 
-        {filteredBookings.length > 0 && (
-          <button type="button" className="book-service-button">
-            Book a service
-          </button>
-        )}
+        <button type="button" className="book-service-button">
+          Book a service
+        </button>
       </div>
 
       <div className="bookings-filter">
@@ -88,9 +86,9 @@ function BookingsPage() {
         ) : (
           <div className="empty-state">
             <p>No bookings yet</p>
-            <button type="button" className="book-service-button">
-              Book a service
-            </button>
+            <p className="empty-state-description">
+              Use the "Book a service" button to add the first one.
+            </p>
           </div>
         )}
       </section>
