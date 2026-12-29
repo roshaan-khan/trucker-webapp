@@ -1,3 +1,4 @@
+
 .truck-navbar {
   width: 100%;
   height: 80px;
@@ -57,7 +58,7 @@
 }
 
 .truck-navbar-links a {
-  color: #4762ff;
+  color: #333333;
   font-family: Inter, sans-serif;
   font-size: 16px;
   font-weight: 500;
@@ -67,6 +68,11 @@
 
 .truck-navbar-links a:hover {
   color: #3449df;
+}
+
+.truck-navbar-links a.active {
+  color: #4762ff;
+  font-weight: 700;
 }
 
 .truck-menu-toggle {

@@ -1,4 +1,6 @@
+
 import { useState } from 'react'
+import { Link, NavLink } from 'react-router-dom'
 import './Navbar.css'
 
 function Navbar() {
@@ -7,10 +9,13 @@ function Navbar() {
   return (
     <header className="truck-navbar">
       <div className="truck-navbar-container">
-        <a href="/" className="truck-navbar-logo">
+        <Link to="/" className="truck-navbar-logo">
           <span className="truck-logo-euro">EURO</span>
-          <span className="truck-logo-name"><span>TRUCK</span><small>SERVICE</small></span>
-        </a>
+          <span className="truck-logo-name">
+            <span>TRUCK</span>
+            <small>SERVICE</small>
+          </span>
+        </Link>
 
         <button
           className="truck-menu-toggle"
@@ -25,9 +30,13 @@ function Navbar() {
         </button>
 
         <nav className={`truck-navbar-links ${menuOpen ? 'is-open' : ''}`}>
-          <a href="/" onClick={() => setMenuOpen(false)}>
+          <NavLink
+            to="/"
+            end
+            onClick={() => setMenuOpen(false)}
+          >
             Bookings
-          </a>
+          </NavLink>
         </nav>
       </div>
     </header>
