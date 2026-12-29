@@ -125,8 +125,4 @@
   .truck-navbar-links.is-open {
     display: flex;
   }
-
-  .truck-navbar-links.is-open a {
-    color: #4762ff;
-  }
 }
