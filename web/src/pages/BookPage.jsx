@@ -1,8 +1,9 @@
+import BookingForm from '../components/BookingForm'
 
 function BookPage() {
   return (
-    <main className="bookings-page">
-      <h1>Book a service</h1>
+    <main className="book-page">
+      <BookingForm />
     </main>
   )
 }
