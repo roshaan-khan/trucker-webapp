@@ -1,3 +1,4 @@
+
 .book-page {
   box-sizing: border-box;
   min-height: calc(100vh - 80px);
@@ -60,6 +61,17 @@
 .booking-form input:focus,
 .booking-form select:focus {
   outline: 2px solid #4762ff;
+}
+
+.booking-form .input-error {
+  border: 1px solid #d92d20;
+}
+
+.booking-form .error-message {
+  margin: -4px 0 10px;
+  color: #d92d20;
+  font-size: 14px;
+  line-height: 1.4;
 }
 
 .booking-form button {
