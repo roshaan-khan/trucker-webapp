@@ -1,6 +1,6 @@
 
 import { useState } from 'react'
-import bookingsData from '../data/bookings'
+import { Link } from 'react-router-dom'
 import services from '../data/services'
 import './BookingsPage.css'
 
@@ -27,8 +27,7 @@ function BookingRow({ name, phone, service, date, onDelete }) {
   )
 }
 
-function BookingsPage() {
-  const [bookings, setBookings] = useState(bookingsData)
+function BookingsPage({ bookings, setBookings }) {
   const [selectedService, setSelectedService] = useState('All services')
 
   function handleDelete(id) {
@@ -47,9 +46,9 @@ function BookingsPage() {
       <div className="bookings-header">
         <h1>Bookings</h1>
 
-        <button type="button" className="book-service-button">
+        <Link to="/book" className="book-service-button">
           Book a service
-        </button>
+        </Link>
       </div>
 
       <div className="bookings-filter">
