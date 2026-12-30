@@ -35,6 +35,7 @@ function BookingForm() {
         id="name"
         name="name"
         type="text"
+        placeholder="Anna"
         value={formData.name}
         onChange={handleChange}
       />
@@ -44,6 +45,7 @@ function BookingForm() {
         id="phone"
         name="phone"
         type="tel"
+        placeholder="+7 (___) ___ __ __"
         value={formData.phone}
         onChange={handleChange}
       />
