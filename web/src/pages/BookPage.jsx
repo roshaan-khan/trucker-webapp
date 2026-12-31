@@ -1,9 +1,9 @@
 import BookingForm from '../components/BookingForm'
 
-function BookPage() {
+function BookPage({ onAddBooking }) {
   return (
     <main className="book-page">
-      <BookingForm />
+      <BookingForm onAddBooking={onAddBooking} />
     </main>
   )
 }

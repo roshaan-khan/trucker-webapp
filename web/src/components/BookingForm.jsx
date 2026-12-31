@@ -1,4 +1,6 @@
+
 import { useState } from 'react'
+import { useNavigate } from 'react-router-dom'
 import services from '../data/services'
 import './BookingForm.css'
 
@@ -30,7 +32,9 @@ function validate(form) {
   return errors
 }
 
-function BookingForm() {
+function BookingForm({ onAddBooking }) {
+  const navigate = useNavigate()
+
   const [formData, setFormData] = useState({
     name: '',
     phone: '',
@@ -56,7 +60,16 @@ function BookingForm() {
     setErrors(validationErrors)
 
     if (Object.keys(validationErrors).length === 0) {
-      console.log(formData)
+      const newBooking = {
+        id: Date.now(),
+        name: formData.name.trim(),
+        phone: formData.phone,
+        service: formData.service,
+        date: formData.date.split('-').reverse().join('.'),
+      }
+
+      onAddBooking(newBooking)
+      navigate('/')
     }
   }
 
