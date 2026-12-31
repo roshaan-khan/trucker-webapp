@@ -55,9 +55,6 @@ function BookingForm() {
     const validationErrors = validate(formData)
     setErrors(validationErrors)
 
-    if (Object.keys(validationErrors).length === 0) {
-      console.log(formData)
-    }
   }
 
   return (
