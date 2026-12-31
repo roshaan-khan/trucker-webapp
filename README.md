@@ -15,14 +15,22 @@ Do not start phase 2 until phase 1 is merged.
 
 UI design in Figma: https://www.figma.com/design/hW3ptX5gCpWLGQonQdhyI0 (private: ask Roshaan for access). Start with the frame `Design notes (read first)`. Each ticket names the frames to use.
 
+## Screenshots
+
+### Bookings Page
+![Bookings page](web/public/screenshots/bookings.png)
+
+### Book a Service Page
+![Book a service page](web/public/screenshots/book-service.png)
+
 ## Run the frontend
 
 ```bash
 cd web
 npm install
-npm run dev      # start the dev server
-npm run lint     # check the code
-npm run build    # production build
+npm run dev
+npm run lint
+npm run build
 ```
 
 ## How we work
