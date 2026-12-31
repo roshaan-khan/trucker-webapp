@@ -71,6 +71,7 @@ function BookingForm() {
         id="name"
         name="name"
         type="text"
+        placeholder="Anna"
         value={formData.name}
         onChange={handleChange}
         aria-describedby={errors.name ? 'name-error' : undefined}
@@ -87,6 +88,7 @@ function BookingForm() {
         id="phone"
         name="phone"
         type="tel"
+        placeholder="+7 (___) ___ __ __"
         value={formData.phone}
         onChange={handleChange}
         aria-describedby={errors.phone ? 'phone-error' : undefined}
